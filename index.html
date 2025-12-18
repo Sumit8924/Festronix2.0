@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESTRONIX 2.0 - The Dark Side of Innovation</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Rajdhani:wght@300;500;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ================= CUSTOM CURSOR ================= -->
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+    <!-- Add this line -->
+    <div class="scroll-indicator"></div>
+
+    <!-- ================= VIDEO BACKGROUND ================= -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <!-- Add your preferred video source -->
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-technology-particle-flow-33587-large.mp4" type="video/mp4">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-technology-particle-flow-33587-large.webm" type="video/webm">
+            <!-- Fallback for browsers that don't support video -->
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- ================= ANIMATED BACKGROUND EFFECTS ================= -->
+    <div class="floating-embers">
+        <div class="ember"></div>
+        <div class="ember"></div>
+        <div class="ember"></div>
+        <div class="ember"></div>
+        <div class="ember"></div>
+        <div class="ember"></div>
+        <div class="ember"></div>
+        <div class="ember"></div>
+        <div class="ember"></div>
+    </div>
+
+    <div class="fire-wave">
+        <div class="wave"></div>
+        <div class="wave"></div>
+        <div class="wave"></div>
+    </div>
+
+    <div class="glowing-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+    </div>
+
+    <!-- ================= LOADER ================= -->
+    <div class="loader">
+        <div class="loader-text" id="loaderText">INITIALIZING SYSTEM</div>
+        <div class="loader-bar">
+            <div class="loader-progress" id="loaderProgress"></div>
+        </div>
+    </div>
+
+    <!-- ================= PARTICLES ================= -->
+    <div class="particles" id="particles"></div>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <nav>
+            <div class="logo">FESTRONIX 2.0</div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul id="navMenu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#spoc">SPOC</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="registration/register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <div class="main-content">
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="typing-container">
+                    <h1>
+                        <span id="typingText"></span>
+                        <span class="typing-cursor" id="typingCursor"></span>
+                    </h1>
+                    <div class="glitch-overlay"></div>
+                </div>
+                <div class="tagline">THE DARK SIDE OF INNOVATION</div>
+                <p>Welcome to the ultimate tech and electronics extravaganza! Join us for innovation, fun, and unforgettable experiences. Where boundaries are pushed and new possibilities emerge in the fiery shadows of tomorrow.</p>
+                <button class="btn" id="registerBtn">ENTER THE FEST</button>
+            </div>
+        </section>
+
+        <!-- ================= EVENTS ================= -->
+        <section id="events">
+            <h2>Featured Events</h2>
+            <div class="events">
+                <div class="event-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>Neural Robotics Arena</h3>
+                    <p>Build and battle AI-powered autonomous robots in an epic showdown of engineering brilliance.</p>
+                </div>
+                <div class="event-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Quantum Hackathon</h3>
+                    <p>48-hour coding marathon pushing the limits of quantum computing to solve complex challenges.</p>
+                </div>
+                <div class="event-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Neuro-Tech Expo</h3>
+                    <p>Showcase groundbreaking neuro-technology projects to industry leaders and investors.</p>
+                </div>
+                <div class="event-card">
+                    <i class="fas fa-vr-cardboard"></i>
+                    <h3>VR Immersion Zone</h3>
+                    <p>Experience next-generation virtual worlds with cutting-edge VR and augmented reality technology.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SPOC SECTION ================= -->
+        <section id="spoc" class="spoc-section">
+            <h2>Single Point of Contact</h2>
+            <div class="spoc-container">
+                <div class="spoc-card">
+                    <div class="spoc-image">
+                        <!-- Replace with actual image -->
+                        <img src="images/spoc/ronit.jpg" alt="Ronit Kumar Mishra" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                    </div>
+                    <h3>Ronit Kumar Mishra</h3>
+                    <p class="title">Event Coordinator</p>
+                    <p>Main contact for all event-related queries and coordination.</p>
+                    <p class="contact">📧 ronit.mishra@festronix.org</p>
+                    <p class="contact">📱 +91 98765 43210</p>
+                </div>
+                <div class="spoc-card">
+                    <div class="spoc-image">
+                        <img src="lubu14.jpg" alt="Sumit Kumar Rout" onerror="this.src='https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                    </div>
+                    <h3>Sumit Kumar Rout</h3>
+                    <p class="title">Technical Lead</p>
+                    <p>Handles all technical queries and competition guidelines.</p>
+                    <p class="contact">📧 sumit.rout@festronix.org</p>
+                    <p class="contact">📱 +91 93379 01038</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TEAM MEMBERS ================= -->
+        <section id="team" class="team-section">
+            <h2>Team Members</h2>
+            <div class="team-container">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/team/suraj.jpg" alt="Suraj Jena" onerror="this.src='https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                    </div>
+                    <h3>Suraj Jena</h3>
+                    <p class="role">Lead Organizer</p>
+                    <p>Overall management and coordination</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/team/shakti.jpg" alt="Shakti Prasad Sahu" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                    </div>
+                    <h3>Shakti Prasad Sahu</h3>
+                    <p class="role">Tech Lead</p>
+                    <p>Technical event management</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/team/priyansu.jpg" alt="Priyansu Rout" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616b786d4d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                    </div>
+                    <h3>Priyansu Rout</h3>
+                    <p class="role">Marketing Head</p>
+                    <p>Promotion and outreach</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="images/team/shaiful.jpg" alt="S.K.Shaiful Adil Qadir" onerror="this.src='https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'">
+                    </div>
+                    <h3>S.K.Shaiful Adil Qadir</h3>
+                    <p class="role">Logistics Manager</p>
+                    <p>Venue and resource management</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+        <footer>
+            <p>FESTRONIX 2.0</p>
+            <p>THE DARK SIDE OF INNOVATION</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-discord"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+            <p style="margin-top: 3rem; font-size: 1rem;">&copy; 2026 FESTRONIX 2.0. All rights reserved.</p>
+            <p style="font-size: 0.9rem; color: #ff9966;">Igniting Innovation Since 2025</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
